@@ -1,0 +1,12 @@
+{
+  "name": "miraz-portfolio",
+  "version": "1.0.0",
+  "description": "Editorial portfolio website for M. Mahfuz Mursalin Miraz (SWE Student, ID 294, Assistant General Secretary at Faridpur Debate Forum), reverse-engineered from Moxa layout.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

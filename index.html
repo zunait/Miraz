@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>M. Mahfuz Mursalin Miraz - SWE Student &amp; Debater</title>
+  <meta name="description" content="Portfolio of M. Mahfuz Mursalin Miraz - Software Engineering student (ID 294), Assistant General Secretary at Faridpur Debate Forum, Debater, and C / C++ / Java developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navigation" role="banner">
+    <div class="navigation-wrapper">
+      <div class="container-navigation">
+        <div class="navigation-left">
+          <a href="index.html" class="brand" aria-label="Miraz Home">
+            <span>MIRAZ<span class="brand-dot">.</span></span>
+          </a>
+        </div>
+
+        <nav class="menu-wrap" aria-label="Primary Navigation">
+          <a href="index.html" class="nav-link is-active" aria-current="page">
+            <div class="menu-text-block">
+              <div>Home</div>
+              <div class="navigation-menu-line"></div>
+            </div>
+          </a>
+          <a href="#projects" class="nav-link">
+            <div class="menu-text-block">
+              <div>Projects</div>
+              <div class="navigation-menu-line"></div>
+            </div>
+          </a>
+          <a href="about.html" class="nav-link">
+            <div class="menu-text-block">
+              <div>About</div>
+              <div class="navigation-menu-line"></div>
+            </div>
+          </a>
+          <a href="about.html#contact" class="nav-link">
+            <div class="menu-text-block">
+              <div>Contact</div>
+              <div class="navigation-menu-line"></div>
+            </div>
+          </a>
+        </nav>
+
+        <div class="navigation-right">
+          <a href="about.html#contact" class="button-secondary-small">Let's talk</a>
+          <button
+            type="button"
+            class="menu-button"
+            id="mobile-menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M2 5H18M2 10H18M2 15H18" stroke="currentColor" stroke-width="2" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <a href="index.html" class="nav-link is-active">Home</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="about.html#contact" class="nav-link">Contact</a>
+      <a href="about.html#contact" class="button-primary" style="margin-top: 8px;">Let's talk</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="section-hero">
+      <div class="container-large">
+        <div class="w-layout-grid hero-grid">
+          <div class="hero-content" data-reveal>
+            <div>
+              <h1>HI, I'M MIRAZ.</h1>
+              <h1>CODE <span class="headline-accent">&amp;</span> DEBATE</h1>
+              <h1>SWE STUDENT &middot; ID 294</h1>
+            </div>
+
+            <div class="header-detail-row">
+              <span class="detail-token">
+                <h5>C / C++ / JAVA</h5>
+                <span class="detail-sep" aria-hidden="true">/</span>
+              </span>
+              <span class="detail-token">
+                <h5>DEBATER</h5>
+                <span class="detail-sep" aria-hidden="true">/</span>
+              </span>
+              <span class="detail-token">
+                <h5>PUBLIC SPEAKING</h5>
+              </span>
+            </div>
+
+            <div class="hero-buttons">
+              <a href="#projects" class="button-primary">Explore Work</a>
+              <a href="about.html#contact" class="button-secondary">Let's talk.</a>
+            </div>
+          </div>
+
+          <div class="hero-image-wrap" data-reveal>
+            <div class="hero-portrait-frame">
+              <img
+                src="assets/miraz-portrait.png"
+                alt="M. Mahfuz Mursalin Miraz"
+                class="hero-portrait-img"
+                width="353"
+                height="373"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tilted Marquee Banner -->
+    <section class="section-banner" aria-label="Core disciplines marquee">
+      <div class="banner-wrapper">
+        <div class="banner">
+          <div class="track-banner">
+            <span class="banner-dot" aria-hidden="true"></span>
+            <div class="banner-text">C PROGRAMMING</div>
+            <span class="banner-dot" aria-hidden="true"></span>
+            <div class="banner-text">C++</div>
+            <span class="banner-dot" aria-hidden="true"></span>
+            <div class="banner-text">JAVA</div>
+            <span class="banner-dot" aria-hidden="true"></span>
+            <div class="banner-text">PUBLIC SPEAKING</div>
+            <span class="banner-dot" aria-hidden="true"></span>
+            <div class="banner-text">FARIDPUR DEBATE FORUM</div>
+            <span class="banner-dot" aria-hidden="true"></span>
+            <div class="banner-text">SOFTWARE ENGINEERING</div>
+          </div>
+          <!-- Duplicate track for seamless infinite loop -->
+          <div class="track-banner" aria-hidden="true">
+            <span class="banner-dot"></span>
+            <div class="banner-text">C PROGRAMMING</div>
+            <span class="banner-dot"></span>
+            <div class="banner-text">C++</div>
+            <span class="banner-dot"></span>
+            <div class="banner-text">JAVA</div>
+            <span class="banner-dot"></span>
+            <div class="banner-text">PUBLIC SPEAKING</div>
+            <span class="banner-dot"></span>
+            <div class="banner-text">FARIDPUR DEBATE FORUM</div>
+            <span class="banner-dot"></span>
+            <div class="banner-text">SOFTWARE ENGINEERING</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Summary Section -->
+    <section class="section-about" id="about">
+      <div class="container">
+        <div class="w-layout-grid grid-about-content" data-reveal>
+          <div>
+            <div class="name-wrapper">
+              <h5>M. MAHFUZ MURSALIN</h5>
+              <span class="detail-sep" aria-hidden="true">/</span>
+              <h5>MIRAZ</h5>
+            </div>
+            <h2>Software Engineering student &amp; Debate leader.</h2>
+          </div>
+
+          <div class="w-layout-grid grid-title-wrapper">
+            <h4>
+              Combining structured systems thinking in C, C++, and Java with clear, persuasive public speaking.
+            </h4>
+            <p class="paragraph-large">
+              As a Software Engineering undergraduate (ID 294) and Assistant General Secretary of Faridpur Debate Forum, I approach both codebases and debate motions with rigorous logic, clean structure, and confident communication.
+            </p>
+            <div class="detail-wrapper">
+              <div>
+                <div class="heading-detail-small">STUDENT ID</div>
+                <h5>294 &middot; SWE</h5>
+              </div>
+              <div>
+                <div class="heading-detail-small">LEADERSHIP</div>
+                <h5>Asst. Gen. Secretary</h5>
+              </div>
+              <div>
+                <div class="heading-detail-small">ORGANIZATION</div>
+                <h5>Faridpur Debate Forum</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Column Metrics Strip -->
+    <section class="section-regular" aria-label="Profile snapshot">
+      <div class="container">
+        <div class="w-layout-grid grid-numbers" data-reveal>
+          <div class="number-cell">
+            <div class="number-large">C &middot; C++ &middot; Java</div>
+            <div class="heading-normal">Core Languages</div>
+          </div>
+          <div class="number-cell-feature">
+            <div class="number-large">294</div>
+            <div class="heading-normal">SWE Student ID</div>
+          </div>
+          <div class="number-cell">
+            <div class="number-large">AGS</div>
+            <div class="heading-normal">Faridpur Debate Forum</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership & Highlights Section -->
+    <section class="section-regular" id="roles">
+      <div class="container">
+        <div class="heading-wrapper" data-reveal>
+          <span class="section-rule" aria-hidden="true"></span>
+          <h2>Roles &amp; Focus</h2>
+          <h6 class="heading-medium margin-top-8">RECOGNITIONS &amp; RESPONSIBILITIES</h6>
+        </div>
+
+        <div class="w-layout-grid card-grid" data-reveal>
+          <a href="about.html" class="award-card">
+            <div class="card-content">
+              <div class="number-block">1</div>
+              <div class="card-content-text">
+                <h5 class="award-heading">Faridpur Debate Forum</h5>
+                <p class="paragraph-large">Assistant General Secretary - Organizing sessions, workshops &amp; tournaments</p>
+              </div>
+            </div>
+            <div class="date-detail-wrapper">
+              <div class="paragraph-regular">LEADERSHIP</div>
+              <div class="paragraph-regular">ACTIVE</div>
+            </div>
+          </a>
+
+          <a href="about.html" class="award-card">
+            <div class="card-content">
+              <div class="number-block">2</div>
+              <div class="card-content-text">
+                <h5 class="award-heading">Competitive Debating &amp; Oratory</h5>
+                <p class="paragraph-large">Structured argumentation, rebuttal strategy &amp; public speaking fluency</p>
+              </div>
+            </div>
+            <div class="date-detail-wrapper">
+              <div class="paragraph-regular">DEBATER</div>
+              <div class="paragraph-regular">FLUENT</div>
+            </div>
+          </a>
+
+          <a href="#projects" class="award-card">
+            <div class="card-content">
+              <div class="number-block">3</div>
+              <div class="card-content-text">
+                <h5 class="award-heading">Systems &amp; OOP Engineering</h5>
+                <p class="paragraph-large">Algorithmic problem solving with C, C++ &amp; object-oriented Java</p>
+              </div>
+            </div>
+            <div class="date-detail-wrapper">
+              <div class="paragraph-regular">C / C++ / JAVA</div>
+              <div class="paragraph-regular">CORE</div>
+            </div>
+          </a>
+
+          <a href="about.html" class="award-card">
+            <div class="card-content">
+              <div class="number-block">4</div>
+              <div class="card-content-text">
+                <h5 class="award-heading">Software Engineering Track</h5>
+                <p class="paragraph-large">Undergraduate SWE Student - Cohort ID 294</p>
+              </div>
+            </div>
+            <div class="date-detail-wrapper">
+              <div class="paragraph-regular">ACADEMIC</div>
+              <div class="paragraph-regular">ID 294</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section-project" id="projects">
+      <div class="container">
+        <div class="heading-wrapper" data-reveal>
+          <span class="section-rule" aria-hidden="true"></span>
+          <div class="margin-bottom-16">
+            <h2>Projects</h2>
+          </div>
+          <h6 class="heading-medium">ENGINEERING &amp; DEBATE INITIATIVES</h6>
+        </div>
+
+        <div class="project-list">
+          <article class="project-item" data-reveal>
+            <div class="project-image-base">
+              <img src="assets/project-c.svg" alt="C Student Record Manager preview" class="project-image" width="460" height="330" />
+            </div>
+            <div class="project-content">
+              <div class="badge-category">
+                <div class="project-category-text">C Programming</div>
+              </div>
+              <h2>Student Record &amp; File I/O Manager</h2>
+              <p class="project-summary">
+                Structured CLI record system built with C structs, dynamic memory allocation, and binary file persistence.
+              </p>
+              <button type="button" class="project-link" data-project="c-records">Read More</button>
+            </div>
+          </article>
+
+          <article class="project-item" data-reveal>
+            <div class="project-image-base">
+              <img src="assets/project-cpp.svg" alt="C++ Data Structures & Algorithm Toolkit preview" class="project-image" width="460" height="330" />
+            </div>
+            <div class="project-content">
+              <div class="badge-category">
+                <div class="project-category-text">C++ &amp; STL</div>
+              </div>
+              <h2>Data Structures &amp; Algorithm Toolkit</h2>
+              <p class="project-summary">
+                Modular C++ implementations of trees, graphs, sorting routines, and complexity benchmarks for SWE coursework.
+              </p>
+              <button type="button" class="project-link" data-project="cpp-dsa">Read More</button>
+            </div>
+          </article>
+
+          <article class="project-item" data-reveal>
+            <div class="project-image-base">
+              <img src="assets/project-java.svg" alt="Java Debate Tabulation System preview" class="project-image" width="460" height="330" />
+            </div>
+            <div class="project-content">
+              <div class="badge-category">
+                <div class="project-category-text">Java OOP</div>
+              </div>
+              <h2>DebateTab: Speaker &amp; Round Scorer</h2>
+              <p class="project-summary">
+                Object-oriented Java utility modeling speaker scores, team matchups, and tournament standings cleanly.
+              </p>
+              <button type="button" class="project-link" data-project="java-tab">Read More</button>
+            </div>
+          </article>
+
+          <article class="project-item" data-reveal>
+            <div class="project-image-base">
+              <img src="assets/project-debate.svg" alt="Faridpur Debate Forum Motion Bank preview" class="project-image" width="460" height="330" />
+            </div>
+            <div class="project-content">
+              <div class="badge-category">
+                <div class="project-category-text">Public Speaking</div>
+              </div>
+              <h2>FDF Motion Bank &amp; Speaker Hub</h2>
+              <p class="project-summary">
+                Curated archive of parliamentary debate motions, case-building frameworks, and speaker prep sheets.
+              </p>
+              <button type="button" class="project-link" data-project="fdf-hub">Read More</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Grid -->
+    <section class="section-large" id="skills">
+      <div class="container">
+        <div class="heading-wrapper" data-reveal>
+          <span class="section-rule" aria-hidden="true"></span>
+          <div class="margin-bottom-16">
+            <h2>Skills</h2>
+          </div>
+          <h6 class="heading-medium">TECHNICAL &amp; COMMUNICATION CAPABILITIES</h6>
+        </div>
+
+        <div class="w-layout-grid service-grid" data-reveal>
+          <a href="about.html" class="service-card">
+            <span class="service-tag">01 / SYSTEMS</span>
+            <div class="margin-bottom-16">
+              <h4>C &amp; C++ Programming</h4>
+            </div>
+            <div class="paragraph-large">
+              Strong foundation in pointers, memory management, STL containers, and algorithmic problem solving.
+            </div>
+          </a>
+
+          <a href="about.html" class="service-card">
+            <span class="service-tag">02 / OBJECT-ORIENTED</span>
+            <div class="margin-bottom-16">
+              <h4>Java Development</h4>
+            </div>
+            <div class="paragraph-large">
+              Building clean object-oriented applications using encapsulation, inheritance, interfaces, and collections.
+            </div>
+          </a>
+
+          <a href="about.html" class="service-card">
+            <span class="service-tag">03 / ARGUMENTATION</span>
+            <div class="margin-bottom-16">
+              <h4>Competitive Debating</h4>
+            </div>
+            <div class="paragraph-large">
+              Case construction, policy analysis, rebuttal under pressure, and mentoring speakers at Faridpur Debate Forum.
+            </div>
+          </a>
+
+          <a href="about.html" class="service-card">
+            <span class="service-tag">04 / ORATORY</span>
+            <div class="margin-bottom-16">
+              <h4>Public Speaking Fluency</h4>
+            </div>
+            <div class="paragraph-large">
+              Articulate stage delivery, technical presentation clarity, and persuasive audience engagement.
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stack & Pillars Grid -->
+    <section class="section-regular" aria-label="Core stack and affiliations">
+      <div class="container">
+        <div class="heading-wrapper" data-reveal>
+          <span class="section-rule" aria-hidden="true"></span>
+          <h2>Stack &amp; Pillars</h2>
+        </div>
+
+        <div class="w-layout-grid grid-customer-logo" data-reveal>
+          <div class="customer-logo">
+            <div class="customer-logo-title">C</div>
+            <div class="customer-logo-sub">Procedural &amp; Memory</div>
+          </div>
+          <div class="customer-logo">
+            <div class="customer-logo-title">C++</div>
+            <div class="customer-logo-sub">STL &amp; Algorithms</div>
+          </div>
+          <div class="customer-logo">
+            <div class="customer-logo-title">Java</div>
+            <div class="customer-logo-sub">OOP Architecture</div>
+          </div>
+          <div class="customer-logo">
+            <div class="customer-logo-title">FDF</div>
+            <div class="customer-logo-sub">Asst. Gen. Secretary</div>
+          </div>
+          <div class="customer-logo">
+            <div class="customer-logo-title">Debater</div>
+            <div class="customer-logo-sub">Argumentation</div>
+          </div>
+          <div class="customer-logo">
+            <div class="customer-logo-title">Oratory</div>
+            <div class="customer-logo-sub">Public Speaking</div>
+          </div>
+          <div class="customer-logo">
+            <div class="customer-logo-title">SWE 294</div>
+            <div class="customer-logo-sub">Engineering Track</div>
+          </div>
+          <div class="customer-logo">
+            <div class="customer-logo-title">Web &amp; Node</div>
+            <div class="customer-logo-sub">HTML &middot; CSS &middot; JS</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Articles / Debate Notes Section -->
+    <section class="section-article" id="notes">
+      <div class="container">
+        <div class="heading-wrapper" data-reveal>
+          <span class="section-rule" aria-hidden="true"></span>
+          <div class="margin-bottom-16">
+            <h2>Notes &amp; Speeches</h2>
+          </div>
+          <h6 class="heading-medium margin-top-8">THOUGHTS ON CODE &amp; DEBATE</h6>
+        </div>
+
+        <div class="collection-list" data-reveal>
+          <button type="button" class="blog-card" data-article="debate-logic">
+            <div class="grid-article-text">
+              <div class="card-content-text">
+                <div class="blog-detail-wrapper">
+                  <div class="blog-title">DEBATE</div>
+                  <div class="blog-title">/</div>
+                  <div class="blog-title">PUBLIC SPEAKING</div>
+                </div>
+                <h5>What Competitive Debating Teaches About Software Architecture</h5>
+              </div>
+              <p>Breaking down complex motions into clear premises mirrors decomposing software into modular, testable components.</p>
+            </div>
+          </button>
+
+          <button type="button" class="blog-card" data-article="c-memory">
+            <div class="grid-article-text">
+              <div class="card-content-text">
+                <div class="blog-detail-wrapper">
+                  <div class="blog-title">ENGINEERING</div>
+                  <div class="blog-title">/</div>
+                  <div class="blog-title">C &amp; C++</div>
+                </div>
+                <h5>Thinking in Memory: Why C and C++ Sharpen SWE Fundamentals</h5>
+              </div>
+              <p>Understanding stack frames, pointers, and explicit ownership builds habits that carry into every higher-level language.</p>
+            </div>
+          </button>
+
+          <button type="button" class="blog-card" data-article="fdf-leadership">
+            <div class="grid-article-text">
+              <div class="card-content-text">
+                <div class="blog-detail-wrapper">
+                  <div class="blog-title">LEADERSHIP</div>
+                  <div class="blog-title">/</div>
+                  <div class="blog-title">FARIDPUR DEBATE FORUM</div>
+                </div>
+                <h5>Leading Debate Workshops as Assistant General Secretary</h5>
+              </div>
+              <p>Notes on organizing speaker training, building stage confidence, and fostering respectful, rigorous discourse.</p>
+            </div>
+          </button>
+        </div>
+
+        <a href="about.html" class="button-article">More About Miraz &amp; Get in Touch</a>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section-newsletter">
+      <div class="container-footer">
+        <div class="newsletter-wrapper">
+          <h5>Stay updated with my notes &amp; projects</h5>
+          <div class="subscribe-form">
+            <form class="form-wrapper" id="newsletter-form" novalidate>
+              <input
+                class="text-field"
+                maxlength="256"
+                name="email"
+                placeholder="EMAIL ADDRESS"
+                type="email"
+                aria-label="Email address"
+                required
+              />
+              <button type="submit" class="button-form">Subscribe</button>
+            </form>
+            <div class="form-status" id="newsletter-status" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="section-footer">
+    <div class="container-footer">
+      <div class="footer-bottom">
+        <div class="w-layout-grid grid-footer">
+          <div class="footer-wrapper">
+            <a href="index.html" class="brand" style="color: #ffffff;" aria-label="Miraz Home">
+              <span>MIRAZ<span class="brand-dot">.</span></span>
+            </a>
+
+            <div class="footer-link-wrapper">
+              <a href="index.html" class="footer-link">Home</a>
+              <a href="#projects" class="footer-link">Projects</a>
+              <a href="about.html" class="footer-link">About</a>
+              <a href="about.html#contact" class="footer-link">Contact</a>
+            </div>
+          </div>
+
+          <div class="footer-wrapper">
+            <p class="body-small-normal title-gray-100">
+              &copy; 2026 M. Mahfuz Mursalin Miraz &middot; SWE Student (ID 294) &middot; AGS, Faridpur Debate Forum
+            </p>
+            <div class="grid-footer-social">
+              <a href="about.html#contact" class="social-link" aria-label="GitHub (add profile URL)">GH</a>
+              <a href="about.html#contact" class="social-link" aria-label="LinkedIn (add profile URL)">IN</a>
+              <a href="about.html#contact" class="social-link" aria-label="Faridpur Debate Forum">FDF</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Editorial Modal for Projects & Notes -->
+  <dialog class="editorial-modal" id="detail-modal" aria-labelledby="modal-title">
+    <div class="modal-header">
+      <div>
+        <div class="heading-detail-small" id="modal-eyebrow">DETAILS</div>
+        <h4 id="modal-title" style="margin-bottom: 0;">Title</h4>
+      </div>
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-meta" id="modal-meta"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

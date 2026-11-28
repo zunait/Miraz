@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" fill="none">
+  <rect width="800" height="420" fill="#161513"/>
+  <rect x="24" y="24" width="752" height="372" stroke="#332F29" stroke-width="2"/>
+  <path d="M708 66L713 88L734 76L722 97L744 102L722 107L734 128L713 116L708 138L703 116L682 128L694 107L672 102L694 97L682 76L703 88L708 66Z" fill="#E94D35"/>
+  <text x="64" y="96" fill="#E94D35" font-family="Bai Jamjuree, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">SWE STUDENT · ID 294</text>
+  <text x="64" y="168" fill="#F2F1EF" font-family="Bai Jamjuree, Arial, sans-serif" font-size="44" font-weight="700">M. Mahfuz Mursalin Miraz</text>
+  <text x="64" y="220" fill="#BDB8AD" font-family="Bai Jamjuree, Arial, sans-serif" font-size="22" font-weight="500">Assistant General Secretary · Faridpur Debate Forum</text>
+  <rect x="64" y="266" width="672" height="2" fill="#332F29"/>
+  <rect x="64" y="302" width="120" height="44" stroke="#F2F1EF" stroke-width="2"/>
+  <text x="124" y="330" text-anchor="middle" fill="#F2F1EF" font-family="Bai Jamjuree, Arial, sans-serif" font-size="16" font-weight="700">C / C++</text>
+  <rect x="204" y="302" width="120" height="44" stroke="#F2F1EF" stroke-width="2"/>
+  <text x="264" y="330" text-anchor="middle" fill="#F2F1EF" font-family="Bai Jamjuree, Arial, sans-serif" font-size="16" font-weight="700">JAVA</text>
+  <rect x="344" y="302" width="170" height="44" fill="#E94D35"/>
+  <text x="429" y="330" text-anchor="middle" fill="#FFFFFF" font-family="Bai Jamjuree, Arial, sans-serif" font-size="16" font-weight="700">DEBATING</text>
+  <rect x="534" y="302" width="202" height="44" stroke="#E94D35" stroke-width="2"/>
+  <text x="635" y="330" text-anchor="middle" fill="#E94D35" font-family="Bai Jamjuree, Arial, sans-serif" font-size="16" font-weight="700">PUBLIC SPEAKING</text>
+</svg>

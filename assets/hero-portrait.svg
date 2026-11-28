@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" fill="none">
+  <rect width="560" height="560" fill="#F2F1EF"/>
+  <!-- Outer editorial circular frame matching Moxa hero portrait badge -->
+  <circle cx="280" cy="280" r="244" fill="#E6E3DE" stroke="#161513" stroke-width="3"/>
+  <circle cx="280" cy="280" r="218" fill="#161513"/>
+  <!-- Geometric accent ring -->
+  <circle cx="280" cy="280" r="196" stroke="#332F29" stroke-width="2" stroke-dasharray="8 8"/>
+  <!-- Top starburst -->
+  <path d="M280 56L284.5 76.2L303.2 64.9L291.9 83.6L312 88L291.9 92.4L303.2 111.1L284.5 99.8L280 120L275.5 99.8L256.8 111.1L268.1 92.4L248 88L268.1 83.6L256.8 64.9L275.5 76.2L280 56Z" fill="#E94D35"/>
+  <!-- Editorial stylized silhouette + monogram -->
+  <text x="280" y="278" text-anchor="middle" fill="#F2F1EF" font-family="Bai Jamjuree, Arial, sans-serif" font-size="136" font-weight="700" letter-spacing="-4">MM</text>
+  <!-- Accent rule -->
+  <rect x="164" y="312" width="232" height="4" fill="#E94D35"/>
+  <text x="280" y="358" text-anchor="middle" fill="#F2F1EF" font-family="Bai Jamjuree, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4">MIRAZ · ID 294</text>
+  <text x="280" y="392" text-anchor="middle" fill="#BDB8AD" font-family="Bai Jamjuree, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="3">SWE STUDENT · DEBATER</text>
+  <!-- Bottom tag pill -->
+  <rect x="136" y="468" width="288" height="48" fill="#E94D35" stroke="#161513" stroke-width="2"/>
+  <text x="280" y="498" text-anchor="middle" fill="#FFFFFF" font-family="Bai Jamjuree, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">AGS · FARIDPUR DEBATE FORUM</text>
+</svg>

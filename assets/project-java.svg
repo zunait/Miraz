@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none">
+  <rect width="640" height="460" fill="#161513"/>
+  <rect x="24" y="24" width="592" height="412" stroke="#E94D35" stroke-width="2"/>
+  <rect x="64" y="64" width="236" height="148" fill="#F2F1EF"/>
+  <text x="84" y="108" fill="#E94D35" font-family="Bai Jamjuree, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">JAVA OOP MODULE</text>
+  <text x="84" y="152" fill="#161513" font-family="Bai Jamjuree, Arial, sans-serif" font-size="32" font-weight="700">DebateTab</text>
+  <text x="84" y="186" fill="#575249" font-family="Bai Jamjuree, Arial, sans-serif" font-size="16" font-weight="600">Speaker &amp; Round Scorer</text>
+  <rect x="336" y="64" width="240" height="148" stroke="#575249" stroke-width="2"/>
+  <text x="360" y="114" fill="#F2F1EF" font-family="monospace" font-size="16">class SpeakerScore {</text>
+  <text x="378" y="146" fill="#E94D35" font-family="monospace" font-size="16">int matter, manner;</text>
+  <text x="378" y="178" fill="#BDB8AD" font-family="monospace" font-size="16">int method;</text>
+  <text x="360" y="202" fill="#F2F1EF" font-family="monospace" font-size="16">}</text>
+  <rect x="64" y="244" width="512" height="144" fill="#23211E" stroke="#575249" stroke-width="2"/>
+  <text x="92" y="294" fill="#E94D35" font-family="Bai Jamjuree, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">OBJECT-ORIENTED DESIGN</text>
+  <text x="92" y="340" fill="#F2F1EF" font-family="Bai Jamjuree, Arial, sans-serif" font-size="24" font-weight="700">Classes · Collections · Tabulation Logic</text>
+</svg>
